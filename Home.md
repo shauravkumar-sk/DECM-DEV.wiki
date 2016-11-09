@@ -1,0 +1,5 @@
+Welcome to the DECM-DEV wiki!
+
+https://help.github.com/articles/importing-a-git-repository-using-the-command-line/
+
+
